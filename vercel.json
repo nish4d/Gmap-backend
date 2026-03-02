@@ -1,0 +1,13 @@
+{
+    "rewrites": [
+        {
+            "source": "/",
+            "destination": "/api"
+        }
+    ],
+    "functions": {
+        "api/extract.js": {
+            "maxDuration": 60
+        }
+    }
+}
